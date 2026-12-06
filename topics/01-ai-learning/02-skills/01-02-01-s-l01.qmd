@@ -84,7 +84,7 @@ Peluang sakit jika positif = 19 / 68 ≈ **27,9%**. Jawaban "95%" adalah kesalah
 
 **Contoh percakapan dengan Socratic AI Tutor:**
 
-Transkrip asli uji coba penyusun. Chatbot: Claude Sonnet 5.5 (Anthropic). Tanggal: 6 Desember 2026. Prompt: P-L01 (Socratic AI Tutor) v0.3 atau v0.4 (versi tidak tercatat saat uji). Durasi: sekitar 20 menit. Teks disalin tanpa diubah; hanya nomor giliran yang ditambahkan.
+Transkrip asli uji coba penyusun. Chatbot: Claude Sonnet 5.5 (Anthropic). Tanggal: 6 Desember 2026. Prompt: P-L01 (Socratic AI Tutor) v0.3, sesuai salinan prompt yang disiapkan untuk uji coba. Durasi: sekitar 20 menit. Teks disalin tanpa diubah; hanya nomor giliran yang ditambahkan.
 
 **Giliran 1 (pesan pembuka)**
 
