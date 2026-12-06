@@ -67,6 +67,8 @@ Soal latihan yang dipakai di bagian ini:
 5. **Cek jawaban, termasuk jawaban AI (5 menit).**
    Tanyakan pada dirimu: "Penyebutku semua orang yang **positif**, atau semua orang yang **sakit**?" Untuk "peluang sakit jika positif", penyebutnya semua yang positif. Kalau ada angka dari AI, hitung ulang dengan tabelmu sebelum memercayainya.
 
+   Lalu **tulis satu hal dari jawaban AI yang kamu cek, dan hasilnya benar atau salah.** Contoh: "Tutor menyebut 19 orang sakit yang hasilnya positif. Aku cek: 95% × 20 = 19. Benar." Kalau hasil cekmu salah, tulis juga angka yang benar menurut tabelmu.
+
 6. **Jelaskan dengan kata sendiri (3 menit).**
    Tulis 2–3 kalimat untuk teman: mengapa jawabannya jauh di bawah 95%?
 
@@ -218,7 +220,7 @@ Peluang sakit jika positif = 19 / 68 ≈ 0,2794, atau 27,9%. Hasilnya cocok deng
 | 2 | Jumlah baris Sakit + Sehat = 1.000 dan kolom Positif sudah dijumlahkan |
 | 3 | Kamu yang menghitung angka akhirnya; AI hanya bertanya atau memberi petunjuk |
 | 4 | Tabel dapat disusun ulang tanpa melihat catatan |
-| 5 | Penyebut yang dipakai adalah seluruh yang positif |
+| 5 | Penyebut yang dipakai adalah seluruh yang positif, dan ada satu catatan tentang hal dari jawaban AI yang dicek beserta hasilnya (benar atau salah) |
 | 6 | Penjelasan menyebut bahwa orang sehat yang keliru positif jumlahnya banyak |
 
 **Masalah yang sering muncul**
@@ -226,6 +228,8 @@ Peluang sakit jika positif = 19 / 68 ≈ 0,2794, atau 27,9%. Hasilnya cocok deng
 | Masalah | Penyebab | Yang dilakukan |
 |---|---|---|
 | AI langsung memberi angka akhir | Prompt P-L01 tidak ditempel, atau pertanyaan diawali "jawab soal ini" | Mulai percakapan baru, tempel ulang P-L01, kirim upayamu sendiri, dan tulis "jangan beri jawaban akhir" |
+| AI membocorkan angka antara, misalnya langsung menyebut 19 orang sakit yang positif atau 980 orang sehat | Tutor tetap memberi sebagian langkah walaupun prompt P-L01 memintanya menahan langkah penyelesaian. Ini terjadi pada giliran 1 uji coba penyusun | Jangan salin angkanya. Hitung angka itu sendiri dari soal, lalu tulis ke tutor: "Jangan sebut angkanya, tanyakan saja langkahnya." Catat kejadian ini di catatan langkah 5 |
+| AI terus memberi soal lanjutan setelah jawaban akhirmu benar | Prompt P-L01 meminta satu pertanyaan transfer setelah mahasiswa berhasil, tetapi tutor tidak berhenti. Pada uji coba penyusun, soal utama selesai di giliran 3 dan tutor terus bertanya sampai giliran 14 | Berhenti setelah kamu menyebut jawaban akhir dan tutor membenarkannya, lalu lanjut ke langkah 4. Soal lanjutan boleh dikerjakan nanti sebagai latihan transfer |
 | Jawabanku 95% | Menukar "positif jika sakit" dengan "sakit jika positif" | Kembali ke tabel, lingkari kolom Positif, hitung berapa yang sakit di dalam kolom itu |
 | Jumlah di tabel tidak 1.000 | Persen orang sehat dihitung dari 1.000, bukan dari jumlah orang sehat | 5% dihitung dari 980 orang sehat, bukan dari 1.000 |
 | Muncul angka desimal (misalnya 48,5 orang) | Populasi 1.000 terlalu kecil untuk angka persennya | Pakai 10.000 orang |
@@ -252,6 +256,8 @@ Kerjakan **tanpa AI** setelah menyelesaikan prosedur.
 | 1 | Tabel benar tetapi salah hitung, atau jawaban benar tanpa tabel/alasan |
 | 0 | Menjawab dengan angka deteksi (75% atau 90%) atau penyebut salah |
 
+**Batas berhasil:** total skor minimal **3 dari 4**, dengan kedua soal dikerjakan tanpa AI dan tanpa melihat catatan. Kalau skormu di bawah 3, kembali ke langkah 2–5 untuk bagian yang salah, lalu kerjakan ulang kedua soal tanpa AI.
+
 ## Sumber dan izin penggunaan
 
 - Cara menyusun tabel dari jumlah orang (frekuensi alami) mengikuti Gigerenzer, G., & Hoffrage, U. (1995). How to improve Bayesian reasoning without instruction: Frequency formats. *Psychological Review, 102*(4), 684–704. <https://doi.org/10.1037/0033-295X.102.4.684>. Judul, penulis, tahun, jurnal, volume, dan halaman dicocokkan dengan metadata DOI di Crossref pada 6 Desember 2026.
@@ -267,9 +273,12 @@ Kerjakan **tanpa AI** setelah menyelesaikan prosedur.
 
 ## Peer review, uji pengguna, dan refleksi
 
-- Reviewer dari tim lain: [ISI]
+- Reviewer dari tim lain: Tim 02, lewat review di PR #46.
 - Bukti uji: [ISI – prosedur ini dipakai pada sesi uji C-L01; tautkan ke file kasus]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
+- Temuan dan revisi:
+  1. Tabel troubleshooting belum memuat masalah yang muncul di uji coba. Revisi: ditambah baris "AI membocorkan angka antara" dan "AI terus memberi soal lanjutan".
+  2. Bukti kompetensi nomor 4 (menemukan kesalahan AI atau menjelaskan mengapa AI benar) belum punya langkah eksplisit, karena langkah 5 hanya meminta hitung ulang. Revisi: langkah 5 sekarang meminta pengguna menulis satu hal dari jawaban AI yang dicek beserta hasilnya, benar atau salah.
+  3. Belum ada batas berhasil secara keseluruhan. Revisi: ditambah batas skor minimal 3 dari 4 pada latihan mandiri, dikerjakan tanpa AI.
+- Tautan PR/Issue: <https://github.com/azral1962/kipp-triune-academic-commons/pull/46>
 
-> **Status DRAFT:** prosedur dan jawaban acuan sudah disusun; transkrip asli dan uji pengguna masih menunggu.
+> **Status DRAFT:** prosedur, jawaban acuan, dan transkrip uji coba penyusun sudah ada, dan review Tim 02 sudah ditindaklanjuti. Uji oleh pengguna lain masih menunggu.
