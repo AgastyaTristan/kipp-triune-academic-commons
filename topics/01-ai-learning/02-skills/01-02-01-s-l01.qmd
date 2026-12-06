@@ -274,11 +274,11 @@ Kerjakan **tanpa AI** setelah menyelesaikan prosedur.
 ## Peer review, uji pengguna, dan refleksi
 
 - Reviewer dari tim lain: Tim 02, lewat review di PR #46.
-- Bukti uji: [ISI – prosedur ini dipakai pada sesi uji C-L01; tautkan ke file kasus]
+- Bukti uji: versi ringkas prosedur ini (tabel 2×2 lebih dulu, lalu P-L01 saat macet) dipakai pada sesi uji [C-L01](../04-case-studies/01-04-01-c-l01.qmd) pada 6 Desember 2026 oleh 4 peserta di luar Tim 01–02 yang belum belajar probabilitas dan statistika (P-L01 v0.4 pada Gemini versi web). Rata-rata skor naik dari 3 menjadi 7,5 dari 10 (rata-rata *normalized gain* 0,64), tetapi soal S4 (mengenali kesalahan jawaban chatbot) tetap rendah. Rincian per peserta ada di [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61).
 - Temuan dan revisi:
   1. Tabel troubleshooting belum memuat masalah yang muncul di uji coba. Revisi: ditambah baris "AI membocorkan angka antara" dan "AI terus memberi soal lanjutan".
   2. Bukti kompetensi nomor 4 (menemukan kesalahan AI atau menjelaskan mengapa AI benar) belum punya langkah eksplisit, karena langkah 5 hanya meminta hitung ulang. Revisi: langkah 5 sekarang meminta pengguna menulis satu hal dari jawaban AI yang dicek beserta hasilnya, benar atau salah.
   3. Belum ada batas berhasil secara keseluruhan. Revisi: ditambah batas skor minimal 3 dari 4 pada latihan mandiri, dikerjakan tanpa AI.
 - Tautan PR/Issue: <https://github.com/azral1962/kipp-triune-academic-commons/pull/46>
 
-> **Status DRAFT:** prosedur, jawaban acuan, dan transkrip uji coba penyusun sudah ada, dan review Tim 02 sudah ditindaklanjuti. Uji oleh pengguna lain masih menunggu.
+> **Status DRAFT:** prosedur, jawaban acuan, dan transkrip uji coba penyusun sudah ada, dan review Tim 02 sudah ditindaklanjuti. Uji oleh pengguna lain sudah dilakukan melalui sesi uji C-L01 (6 Desember 2026, 4 peserta). Temuan untuk revisi berikutnya: langkah 5 (memeriksa jawaban AI) perlu latihan tambahan karena kemampuan mengenali kesalahan chatbot belum meningkat sebanyak kemampuan menghitung.
