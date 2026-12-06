@@ -84,7 +84,7 @@ Peluang sakit jika positif = 19 / 68 ≈ **27,9%**. Jawaban "95%" adalah kesalah
 
 **Contoh percakapan dengan Socratic AI Tutor:**
 
-Transkrip asli uji coba penyusun. Chatbot: Claude Sonnet 5.5 (Anthropic). Tanggal: 6 Desember 2026. Prompt: P-L01 (Socratic AI Tutor). Durasi: sekitar 20 menit. Teks disalin tanpa diubah; hanya nomor giliran yang ditambahkan.
+Transkrip asli uji coba penyusun. Chatbot: Claude Sonnet 5.5 (Anthropic). Tanggal: 6 Desember 2026. Prompt: P-L01 (Socratic AI Tutor) v0.3 atau v0.4 (versi tidak tercatat saat uji). Durasi: sekitar 20 menit. Teks disalin tanpa diubah; hanya nomor giliran yang ditambahkan.
 
 **Giliran 1 (pesan pembuka)**
 
@@ -260,7 +260,7 @@ Kerjakan **tanpa AI** setelah menyelesaikan prosedur.
 
 ## Catatan penggunaan AI dan etika
 
-- **Peran AI dalam penyusunan:** Claude (Anthropic) membantu menyusun draf kerangka, prosedur, dan soal latihan. Penulis tidak mengubah isi draf itu. Yang ditambahkan penulis adalah transkrip uji coba, tabel langkah 4, dan hasil pengecekan.
+- **Peran AI dalam penyusunan:** Claude (Anthropic) membantu menyusun draf kerangka, prosedur, dan soal latihan. Penulis mengganti angka soal contoh (2%, 95%, 5%) sesuai soal yang dipraktikkan, menyesuaikan tabel acuan dan troubleshooting, menambahkan aturan kapan boleh berhenti di langkah 3, serta menambahkan transkrip uji coba, tabel langkah 4, dan hasil pengecekan.
 - **Peran AI dalam prosedur:** chatbot dipakai hanya sebagai tutor pada langkah 3 dengan prompt P-L01. Uji coba penyusun memakai Claude Sonnet 5.5 (Anthropic) pada 6 Desember 2026, sekitar 20 menit.
 - **Pengecekan manusia:** angka jawaban acuan (19/68, 60/106, 45/83) dan semua angka di transkrip dihitung ulang dengan skrip Python oleh Claude (Anthropic) lewat Claude Code pada 6 Desember 2026. Agastya menghitung ulang ketiga angka acuan dengan kalkulator pada 6 Desember 2026: 19/68 ≈ 0,279; 60/106 ≈ 0,566; 45/83 ≈ 0,542. Hasilnya cocok dengan jawaban acuan.
 - **Data yang tidak dibagikan:** tidak ada data pribadi. Soal latihan bersifat fiktif.
