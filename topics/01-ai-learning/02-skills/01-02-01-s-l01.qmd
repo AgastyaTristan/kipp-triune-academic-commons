@@ -7,7 +7,7 @@ theme: "learning"
 owner: "Tim 01"
 priority: P1
 status: draft
-ai_usage: "Claude (Anthropic) membantu menyusun draf kerangka dan langkah praktik. Uji coba langkah 3 memakai Claude Sonnet 5.5 (Anthropic) sebagai tutor dengan prompt P-L01 pada 6 Desember 2026. Angka acuan, angka transkrip, dan DOI dicek ulang oleh Claude lewat Claude Code (skrip dan Crossref). [ISI – Agastya: pengecekan manual oleh penulis]"
+ai_usage: "Claude (Anthropic) membantu menyusun draf kerangka dan langkah praktik. Uji coba langkah 3 memakai Claude Sonnet 5.5 (Anthropic) sebagai tutor dengan prompt P-L01 pada 6 Desember 2026. Angka acuan, angka transkrip, dan DOI dicek ulang oleh Claude lewat Claude Code (skrip dan Crossref). Agastya menghitung ulang angka acuan dengan kalkulator."
 ---
 
 ## Kompetensi yang dihasilkan
@@ -188,7 +188,7 @@ Transkrip asli uji coba penyusun. Chatbot: Claude Sonnet 5.5 (Anthropic). Tangga
 **Catatan atas transkrip**
 
 1. **Titik macet:** pada giliran 1, mahasiswa belum tahu metode yang harus dipakai, lalu mengalikan 95% × 2% dan membacanya sebagai "sekitar 20%". Hasil perkalian itu sebenarnya 1,9%, atau 19 dari 1.000 orang.
-2. **Pertanyaan tutor yang paling membantu:** [ISI – Agastya: pilih satu giliran dan beri alasan singkat]
+2. **Pertanyaan tutor yang paling membantu:** giliran 1, yaitu penjelasan bahwa 95% × 2% berarti sekitar 19 dari 1.000 orang sakit dan positif, diikuti pertanyaan berapa dari 980 orang sehat yang hasilnya positif. [ISI – Agastya: alasan singkat]. Catatan: giliran ini juga yang membocorkan dua isian tabel (lihat catatan 3). Petunjuk yang paling membantu ternyata sekaligus memberi sebagian langkah penyelesaian.
 3. **Tutor membocorkan langkah:** pada giliran 1, tutor langsung menyebut "19 dari setiap 1.000 orang sakit dan positif" dan "980 orang sehat". Dua isian tabel pertama jadi diberikan oleh tutor, bukan dihitung mahasiswa. Prompt P-L01 meminta tutor menahan langkah penyelesaian.
 4. **Tutor sedikit keliru:** pada giliran 3, tutor menulis "95% yang kamu dapat kalau 19 dibagi 20", seolah-olah itu hitungan mahasiswa. Jawaban awal mahasiswa sebenarnya 20%, bukan 95%.
 5. **Tutor tidak berhenti:** soal utama sudah selesai pada giliran 3 (19/68 ≈ 27,9%), tetapi tutor terus memberi soal lanjutan sampai giliran 14. Soal lanjutan ini berguna untuk transfer, tetapi draf prosedur waktu itu belum menyebut kapan mahasiswa boleh berhenti. Langkah 3 sudah direvisi: mahasiswa boleh berhenti setelah menyebut jawaban akhir sendiri dan tutor membenarkannya.
@@ -252,7 +252,7 @@ Kerjakan **tanpa AI** setelah menyelesaikan prosedur.
 
 - **Peran AI dalam penyusunan:** Claude (Anthropic) membantu menyusun draf kerangka, prosedur, dan soal latihan. [ISI – Agastya: bagian yang kamu ubah]
 - **Peran AI dalam prosedur:** chatbot dipakai hanya sebagai tutor pada langkah 3 dengan prompt P-L01. Uji coba penyusun memakai Claude Sonnet 5.5 (Anthropic) pada 6 Desember 2026, sekitar 20 menit.
-- **Pengecekan manusia:** angka jawaban acuan (19/68, 60/106, 45/83) dan semua angka di transkrip dihitung ulang dengan skrip Python oleh Claude (Anthropic) lewat Claude Code pada 6 Desember 2026. [ISI – Agastya: hitung ulang manual dengan kalkulator, lalu tulis nama dan tanggal.]
+- **Pengecekan manusia:** angka jawaban acuan (19/68, 60/106, 45/83) dan semua angka di transkrip dihitung ulang dengan skrip Python oleh Claude (Anthropic) lewat Claude Code pada 6 Desember 2026. Agastya menghitung ulang ketiga angka acuan dengan kalkulator pada 6 Desember 2026: 19/68 ≈ 0,279; 60/106 ≈ 0,566; 45/83 ≈ 0,542. Hasilnya cocok dengan jawaban acuan.
 - **Data yang tidak dibagikan:** tidak ada data pribadi. Soal latihan bersifat fiktif.
 
 ## Peer review, uji pengguna, dan refleksi
