@@ -188,7 +188,7 @@ Transkrip asli uji coba penyusun. Chatbot: Claude Sonnet 5.5 (Anthropic). Tangga
 **Catatan atas transkrip**
 
 1. **Titik macet:** pada giliran 1, mahasiswa belum tahu metode yang harus dipakai, lalu mengalikan 95% × 2% dan membacanya sebagai "sekitar 20%". Hasil perkalian itu sebenarnya 1,9%, atau 19 dari 1.000 orang.
-2. **Pertanyaan tutor yang paling membantu:** giliran 1, yaitu penjelasan bahwa 95% × 2% berarti sekitar 19 dari 1.000 orang sakit dan positif, diikuti pertanyaan berapa dari 980 orang sehat yang hasilnya positif. [ISI – Agastya: alasan singkat]. Catatan: giliran ini juga yang membocorkan dua isian tabel (lihat catatan 3). Petunjuk yang paling membantu ternyata sekaligus memberi sebagian langkah penyelesaian.
+2. **Pertanyaan tutor yang paling membantu:** giliran 1, yaitu penjelasan bahwa 95% × 2% berarti sekitar 19 dari 1.000 orang sakit dan positif, diikuti pertanyaan berapa dari 980 orang sehat yang hasilnya positif. Alasan penulis: "Giliran 1 langsung meluruskan kesalahan hitung perkalian 95% × 2% menjadi frekuensi alami (19 dari 1.000 orang) sekaligus memancing saya menghitung sisa kelompok sehat (980 orang) yang terkena positif palsu, sehingga konsep pembentukan penyebut dari dua sumber hasil positif langsung terlihat jelas." Catatan: giliran ini juga yang membocorkan dua isian tabel (lihat catatan 3). Petunjuk yang paling membantu ternyata sekaligus memberi sebagian langkah penyelesaian.
 3. **Tutor membocorkan langkah:** pada giliran 1, tutor langsung menyebut "19 dari setiap 1.000 orang sakit dan positif" dan "980 orang sehat". Dua isian tabel pertama jadi diberikan oleh tutor, bukan dihitung mahasiswa. Prompt P-L01 meminta tutor menahan langkah penyelesaian.
 4. **Tutor sedikit keliru:** pada giliran 3, tutor menulis "95% yang kamu dapat kalau 19 dibagi 20", seolah-olah itu hitungan mahasiswa. Jawaban awal mahasiswa sebenarnya 20%, bukan 95%.
 5. **Tutor tidak berhenti:** soal utama sudah selesai pada giliran 3 (19/68 ≈ 27,9%), tetapi tutor terus memberi soal lanjutan sampai giliran 14. Soal lanjutan ini berguna untuk transfer, tetapi draf prosedur waktu itu belum menyebut kapan mahasiswa boleh berhenti. Langkah 3 sudah direvisi: mahasiswa boleh berhenti setelah menyebut jawaban akhir sendiri dan tutor membenarkannya.
@@ -196,7 +196,17 @@ Transkrip asli uji coba penyusun. Chatbot: Claude Sonnet 5.5 (Anthropic). Tangga
 
 **Contoh hasil langkah 4 (mengerjakan ulang tanpa AI):**
 
-Pada uji coba ini, tabel disusun selama dialog dengan tutor (giliran 1–3) dan tidak dikerjakan ulang secara terpisah setelah percakapan ditutup. Jadi langkah 4 belum dijalankan sesuai prosedur. [ISI – Agastya: tutup chat, susun ulang tabel 1.000 orang di kertas tanpa melihat catatan, lalu tempel ketikan atau foto hasilnya beserta bagian yang sempat terlupa.]
+Selama dialog, tabel disusun bersama tutor (giliran 1–3). Setelah percakapan ditutup, penulis menyusun ulang tabel berikut dari ingatan, tanpa melihat catatan atau chat:
+
+| | Positif | Negatif | Jumlah |
+|---|---:|---:|---:|
+| Sakit | 19 | 1 | 20 |
+| Sehat | 49 | 931 | 980 |
+| **Jumlah** | **68** | 932 | 1.000 |
+
+Peluang sakit jika positif = 19 / 68 ≈ 0,2794, atau 27,9%. Hasilnya cocok dengan jawaban acuan.
+
+*Bagian yang sempat lupa atau salah (catatan penulis):* "Awalnya mengira 95% × 2% menghasilkan 20% (padahal hasilnya 1,9% atau 19 orang dari 1.000), serta lupa bahwa angka 19 itu baru satu bagian dari penyebut karena belum menjumlahkannya dengan kelompok sehat yang mendapat hasil positif palsu (49 orang)."
 
 ## Troubleshooting dan verifikasi
 
@@ -250,7 +260,7 @@ Kerjakan **tanpa AI** setelah menyelesaikan prosedur.
 
 ## Catatan penggunaan AI dan etika
 
-- **Peran AI dalam penyusunan:** Claude (Anthropic) membantu menyusun draf kerangka, prosedur, dan soal latihan. [ISI – Agastya: bagian yang kamu ubah]
+- **Peran AI dalam penyusunan:** Claude (Anthropic) membantu menyusun draf kerangka, prosedur, dan soal latihan. Penulis tidak mengubah isi draf itu. Yang ditambahkan penulis adalah transkrip uji coba, tabel langkah 4, dan hasil pengecekan.
 - **Peran AI dalam prosedur:** chatbot dipakai hanya sebagai tutor pada langkah 3 dengan prompt P-L01. Uji coba penyusun memakai Claude Sonnet 5.5 (Anthropic) pada 6 Desember 2026, sekitar 20 menit.
 - **Pengecekan manusia:** angka jawaban acuan (19/68, 60/106, 45/83) dan semua angka di transkrip dihitung ulang dengan skrip Python oleh Claude (Anthropic) lewat Claude Code pada 6 Desember 2026. Agastya menghitung ulang ketiga angka acuan dengan kalkulator pada 6 Desember 2026: 19/68 ≈ 0,279; 60/106 ≈ 0,566; 45/83 ≈ 0,542. Hasilnya cocok dengan jawaban acuan.
 - **Data yang tidak dibagikan:** tidak ada data pribadi. Soal latihan bersifat fiktif.
